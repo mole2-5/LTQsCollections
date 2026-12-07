@@ -1,8 +1,0 @@
-{
-  "version": 1,
-  "modes": [
-    { "id": "classic", "nameKey": "mode.classic", "descKey": "mode.classic.desc", "timed": false, "stepLimited": false, "showPanel": false, "defaultLevelId": 1, "nextOnWin": true, "timeLimit": 0, "stepRatio": 0 },
-    { "id": "challenge", "nameKey": "mode.challenge", "descKey": "mode.challenge.desc", "timed": true, "stepLimited": true, "showPanel": false, "defaultLevelId": 2, "nextOnWin": true, "timeLimit": 90, "stepRatio": 1.6 },
-    { "id": "custom", "nameKey": "mode.custom", "descKey": "mode.custom.desc", "timed": false, "stepLimited": false, "showPanel": true, "defaultLevelId": 3, "nextOnWin": false, "timeLimit": 0, "stepRatio": 0 }
-  ]
-}
