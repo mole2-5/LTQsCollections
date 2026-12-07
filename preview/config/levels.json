@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "levels": [
+    { "id": 1, "disks": 3, "title": "初识", "subtitle": "三层塔", "minSteps": 7, "ratingId": "default", "hintTextId": "hint.l1", "parSeconds": 20 },
+    { "id": 2, "disks": 4, "title": "渐入", "subtitle": "四层塔", "minSteps": 15, "ratingId": "default", "hintTextId": "hint.l2", "parSeconds": 45 },
+    { "id": 3, "disks": 5, "title": "熟练", "subtitle": "五层塔", "minSteps": 31, "ratingId": "default", "hintTextId": "hint.l3", "parSeconds": 90 },
+    { "id": 4, "disks": 6, "title": "挑战", "subtitle": "六层塔", "minSteps": 63, "ratingId": "default", "hintTextId": "hint.l4", "parSeconds": 180 },
+    { "id": 5, "disks": 7, "title": "高手", "subtitle": "七层塔", "minSteps": 127, "ratingId": "default", "hintTextId": "hint.l5", "parSeconds": 360 },
+    { "id": 6, "disks": 8, "title": "大师", "subtitle": "八层塔", "minSteps": 255, "ratingId": "default", "hintTextId": "hint.l6", "parSeconds": 720 }
+  ]
+}

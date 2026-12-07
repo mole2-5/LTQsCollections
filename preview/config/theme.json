@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "design": { "width": 750, "height": 1624, "safeTop": 88, "safeBottom": 88, "minTouch": 88 },
+  "board": {
+    "poleCount": 3,
+    "poleLabels": ["A", "B", "C"],
+    "diskMinWidthRatio": 0.20,
+    "diskMaxWidthRatio": 0.88,
+    "diskHeightRatio": 0.052,
+    "poleWidthRatio": 0.018
+  },
+  "palette": {
+    "diskColors": ["#85B7EB", "#9FE1CB", "#FAC775", "#F0997B", "#AFA9EC", "#C0DD97", "#F4C0D1", "#B5D4F4"],
+    "diskText": "#2C2C2A",
+    "accent": "#7F77DD",
+    "star": "#EF9F27",
+    "danger": "#E24B4A"
+  },
+  "animation": {
+    "feedbackMs": 120,
+    "transitionMs": 240,
+    "moveMs": 180,
+    "liftPx": 14,
+    "staggerMs": 40,
+    "particleMs": 900,
+    "particleCount": 10,
+    "toastMs": 1800,
+    "easing": "cubic-bezier(0.22, 0.61, 0.36, 1)"
+  },
+  "audio": {
+    "volume": 0.14,
+    "waveform": "sine",
+    "sfx": {
+      "tap": { "notes": [{ "freq": 520, "vol": 1 }], "gap": 0, "attack": 0.005, "duration": 0.06 },
+      "pick": { "notes": [{ "freq": 660, "vol": 1 }], "gap": 0, "attack": 0.005, "duration": 0.08 },
+      "place": { "notes": [{ "freq": 420, "vol": 1 }], "gap": 0, "attack": 0.005, "duration": 0.09 },
+      "invalid": { "notes": [{ "freq": 180, "vol": 1 }], "gap": 0, "attack": 0.005, "duration": 0.14 },
+      "win": { "notes": [{ "freq": 523, "vol": 1 }, { "freq": 659, "vol": 1 }, { "freq": 784, "vol": 1 }, { "freq": 1047, "vol": 1 }], "gap": 0.11, "attack": 0.01, "duration": 0.18 },
+      "lose": { "notes": [{ "freq": 300, "vol": 1 }, { "freq": 220, "vol": 1 }], "gap": 0.13, "attack": 0.01, "duration": 0.20 }
+    }
+  },
+  "feedback": { "invalidVibrate": [30], "winVibrate": [20, 40, 20] },
+  "autoDemo": { "stepMs": 620 }
+}

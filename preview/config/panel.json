@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "fields": [
+    { "id": "disks", "type": "stepper", "labelKey": "panel.disks", "min": 3, "max": 8, "step": 1, "default": 3 },
+    { "id": "timed", "type": "toggle", "labelKey": "panel.timed", "default": false },
+    { "id": "timeLimit", "type": "number", "labelKey": "panel.timeLimit", "min": 5, "max": 600, "default": 60, "visibleWhen": "timed", "minExpr": "staticMin" },
+    { "id": "stepLimited", "type": "toggle", "labelKey": "panel.stepLimited", "default": false },
+    { "id": "stepLimit", "type": "number", "labelKey": "panel.stepLimit", "min": 1, "max": 999, "default": 31, "visibleWhen": "stepLimited", "minExpr": "levelMinSteps" },
+    { "id": "goalPole", "type": "select", "labelKey": "panel.goalPole", "default": 2, "options": [{ "value": 1, "labelKey": "panel.goalB" }, { "value": 2, "labelKey": "panel.goalC" }] },
+    { "id": "autoDemo", "type": "toggle", "labelKey": "panel.autoDemo", "default": false }
+  ]
+}

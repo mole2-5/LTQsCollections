@@ -1,0 +1,35 @@
+<svg viewBox="0 0 680 300" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>汉诺塔小游戏界面流程图</title>
+<desc>主菜单分流到经典闯关、挑战模式与自定义开局，三者汇入同一游戏主循环，胜负判定后进入结算，结算可下一关、重玩或返回菜单。</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<rect x="40" y="50" width="100" height="56" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text class="th" x="90" y="70" text-anchor="middle" dominant-baseline="central">主菜单</text>
+<text class="ts" x="90" y="88" text-anchor="middle" dominant-baseline="central">入口与存档</text>
+<rect x="165" y="50" width="100" height="56" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text class="th" x="215" y="70" text-anchor="middle" dominant-baseline="central">模式选择</text>
+<text class="ts" x="215" y="88" text-anchor="middle" dominant-baseline="central">经典 / 挑战</text>
+<rect x="290" y="50" width="100" height="56" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text class="th" x="340" y="70" text-anchor="middle" dominant-baseline="central">游戏主循环</text>
+<text class="ts" x="340" y="88" text-anchor="middle" dominant-baseline="central">状态机与输入</text>
+<rect x="415" y="50" width="100" height="56" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text class="th" x="465" y="70" text-anchor="middle" dominant-baseline="central">胜负判定</text>
+<text class="ts" x="465" y="88" text-anchor="middle" dominant-baseline="central">通关 / 超时 / 超步</text>
+<rect x="540" y="50" width="100" height="56" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text class="th" x="590" y="70" text-anchor="middle" dominant-baseline="central">结算弹窗</text>
+<text class="ts" x="590" y="88" text-anchor="middle" dominant-baseline="central">星级与存档</text>
+<path class="arr" d="M140 78 L163 78" fill="none" stroke="var(--color-text-tertiary)" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path class="arr" d="M265 78 L288 78" fill="none" stroke="var(--color-text-tertiary)" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path class="arr" d="M390 78 L413 78" fill="none" stroke="var(--color-text-tertiary)" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path class="arr" d="M515 78 L538 78" fill="none" stroke="var(--color-text-tertiary)" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="215" y="160" width="230" height="56" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-tertiary)" stroke-width="0.5"/>
+<text class="th" x="330" y="180" text-anchor="middle" dominant-baseline="central">自定义开局面板（可选分支）</text>
+<text class="ts" x="330" y="198" text-anchor="middle" dominant-baseline="central">字段表驱动生成 · 校验通过才开局</text>
+<path d="M215 106 L215 188 L213 188" fill="none" stroke="var(--color-border-primary)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<path d="M445 188 L445 130 L342 130 L342 108" fill="none" stroke="var(--color-border-primary)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<text class="ts" x="40" y="248">结算出口：下一关 → 回到主循环 · 重玩 → 重置同一局 · 返回 → 主菜单 · 撤销 / 提示 / 自动演示均在主循环内闭环</text>
+<text class="ts" x="40" y="270">实线为必经路径，虚线为可选分支；三种模式共用同一套配置表与状态机，不做三份业务代码</text>
+</svg>
